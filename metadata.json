@@ -1,0 +1,5 @@
+{
+  "name": "VoidArcade",
+  "description": "A high-performance vanilla JS dark-mode gaming platform with custom state-driven navigation and neon aesthetic.",
+  "requestFramePermissions": []
+}
